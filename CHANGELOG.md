@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Updated
+- Pulled in changes for eo-protocol, with impact to generated code:
+    - [Change inn alternate_spawn_enabled to alternate_spawn_level](https://github.com/cirras/eo-protocol/commit/7fe75e651e11ef04ff5b6aca37c34c8d5517e9eb): `InnRecord.AlternateSpawnEnabled` (bool) is now `InnRecord.AlternateSpawnLevel` (int). Players at or above this level respawn at the alternate spawn point; 0 disables it.
+
 ## [1.4.0] - 2026-10-02
 
 ### Added
