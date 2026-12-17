@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-16
+
 ### Updated
 - Pulled in changes for eo-protocol, with impact to generated code:
     - [Change inn alternate_spawn_enabled to alternate_spawn_level](https://github.com/cirras/eo-protocol/commit/7fe75e651e11ef04ff5b6aca37c34c8d5517e9eb): `InnRecord.AlternateSpawnEnabled` (bool) is now `InnRecord.AlternateSpawnLevel` (int). Players at or above this level respawn at the alternate spawn point; 0 disables it.
@@ -163,7 +165,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     - Data encryption
     - Packet sequencing
 
-[Unreleased]: https://github.com/ethanmoffat/eolib-dotnet/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/ethanmoffat/eolib-dotnet/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/ethanmoffat/eolib-dotnet/releases/tag/v1.5.0
 [1.4.0]: https://github.com/ethanmoffat/eolib-dotnet/releases/tag/v1.4.0
 [1.3.0]: https://github.com/ethanmoffat/eolib-dotnet/releases/tag/v1.3.0
 [1.2.0]: https://github.com/ethanmoffat/eolib-dotnet/releases/tag/v1.2.0
